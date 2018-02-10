@@ -4,6 +4,8 @@ Interested in the Indian startup ecosystem just like me? Wanted to know what typ
 **Content**
 This dataset has funding information of the Indian startups from January 2015 to August 2017. It includes columns with the date funded, the city the startup is based out of, the names of the funders, and the amount invested (in USD).
 
+Startup India campaign is based on an action plan aimed at promoting bank financing for start-up ventures to boost entrepreneurship and encourage start ups with jobs creation. The campaign was first announced by Prime Minister on 15 August 2015, This made many new startup registration and funding, Later in mid 2016 some newbie companies couldn't show case good expected profits which lost confidence among investors.
+
 **Inspiration**
 Possible questions which could be answered are:
 
@@ -12,3 +14,5 @@ Do cities play a major role in funding?
 Which industries are favored by investors for funding?
 Who are the important investors in the Indian Ecosystem?
 How much funds does startups generally get in India?
+Did Startup India campaign have any impact in the startup trend in India?
+
